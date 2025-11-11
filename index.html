@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🔑 Jay User Access | jaynatusvincere.vercel.app</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🔑 Jay User Access | jaynatusvincere.vercel.app</h1>
+    <div class="mode">Galaxy Mode ☄️</div>
+  </header>
+
+  <main>
+    <div class="top-buttons">
+      <button class="btn blue">Reguler</button>
+      <button class="btn purple">Orang Dalam</button>
+      <button class="btn red">Block IP</button>
+      <button class="btn green">Join Grup WhatsApp</button>
+      <button class="btn glow">Copy Script</button>
+    </div>
+
+    <div class="user-controls">
+      <input type="text" id="usernameInput" placeholder="Masukkan Username Roblox">
+      <input type="number" id="durationInput" placeholder="Durasi (hari)">
+      <button id="addUser" class="btn glow">Tambah User</button>
+    </div>
+
+    <table id="userTable">
+      <thead>
+        <tr>
+          <th>No</th>
+          <th>Username</th>
+          <th>Waktu Kadaluarsa</th>
+          <th>Aksi Admin</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <div class="global-actions">
+      <button id="logout" class="btn red">Logout Admin (Owner)</button>
+      <button id="reduceAll" class="btn orange">Kurangi Durasi Global</button>
+      <button id="addAll" class="btn blue">Tambah Durasi Global</button>
+      <button id="setRegular" class="btn yellow">Set Hari Reguler</button>
+    </div>
+
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="Cari username...">
+      <button id="searchBtn" class="btn glow">Cari</button>
+    </div>
+  </main>
+
+  <footer>
+    © <span id="year"></span> JayNatusVincere — made with 💜 in Galaxy Mode
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
